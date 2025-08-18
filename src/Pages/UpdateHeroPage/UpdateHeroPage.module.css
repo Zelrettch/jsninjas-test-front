@@ -1,0 +1,29 @@
+.form {
+  margin-bottom: 30px;
+}
+
+.uploader {
+  margin-bottom: 30px;
+}
+
+.uploadBtn {
+  display: block;
+  margin-top: 20px;
+  background-color: transparent;
+  padding: 10px;
+  border: 2px solid black;
+  margin-left: auto;
+  margin-right: auto;
+  cursor: pointer;
+}
+
+.deletePageBtn {
+  display: block;
+  color: white;
+  background-color: red;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}

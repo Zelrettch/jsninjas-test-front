@@ -1,0 +1,9 @@
+.edit {
+  padding: 10px;
+  background-color:darkblue;
+  color: white;
+  border-radius: 10px;
+  margin-left: 100%;
+  display: block;
+  width: 190px;
+}

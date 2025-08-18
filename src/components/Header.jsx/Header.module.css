@@ -1,0 +1,12 @@
+.nav {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 50px
+}
+
+.link {
+  display: block;
+  border-bottom: 2px solid black;
+}

@@ -1,0 +1,53 @@
+.hidden {
+  visibility: hidden;
+}
+
+.container {
+  flex-grow: 1;
+}
+
+.fileInputLabel {
+  display: flex;
+  margin-left: 100%;
+  padding: 20px;
+  border: 2px solid black;
+  justify-content: center;
+  align-items: center;
+  width: 0;
+  height: 0;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.fileInputLabel svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.fileItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.info {
+  display: flex;
+}
+
+.info span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.removeButton {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+
+}
+

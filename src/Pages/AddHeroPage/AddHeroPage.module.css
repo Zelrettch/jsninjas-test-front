@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  justify-content: stretch;
+  gap: 20px;
+}
+
+.form {
+  max-width: 700px;
+  width: 100%;
+}

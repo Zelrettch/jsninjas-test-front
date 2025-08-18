@@ -1,0 +1,9 @@
+.heroDetails {
+  display: flex;
+  gap: 20px;
+}
+
+.heroDetails img {
+  width: 400px;
+  height: auto;
+}
